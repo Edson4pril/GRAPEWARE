@@ -1,0 +1,108 @@
+/* ========================================
+   RESET CSS - Normalização Básica
+   ======================================== */
+
+/* Box Sizing */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* Remover margens padrão */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* Prevenir overflow horizontal */
+html, body {
+  overflow-x: hidden;
+}
+
+/* Altura minima */
+html, body {
+  min-height: 100vh;
+}
+
+/* Tipografia base */
+body {
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Imagens responsivas */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Inputs e botões herdar fonte */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* Links sem estilo específico */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Listas sem marcadores */
+ul, ol {
+  list-style: none;
+}
+
+/* Tabelas */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* Elementos de formulário */
+input, textarea, button, select {
+  border: none;
+  outline: none;
+  background: none;
+}
+
+/* Elementos de citações */
+blockquote, q {
+  quotes: none;
+}
+
+/* Elementos de código */
+code, pre {
+  font-family: monospace;
+  font-size: 1em;
+}
+
+/* Selecção de texto */
+::selection {
+  background-color: var(--primary-color);
+  color: var(--text-color);
+}
+
+/* Scrollbar personalizada (Webkit) */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-color);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--secondary-color);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-color);
+}
+
+/* Foco visível para acessibilidade */
+:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}

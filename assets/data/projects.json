@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "TechCorp Corporate Website",
+    "client": "TechCorp Portugal",
+    "category": "Web Development",
+    "tags": ["Web", "Corporate", "SEO"],
+    "description": "Website institucional moderno com área de clientes e portal de notícias.",
+    "image": "project-techcorp.jpg",
+    "url": "#"
+  },
+  {
+    "id": 2,
+    "title": "StartUp Lisboa E-commerce",
+    "client": "StartUp Lisboa",
+    "category": "E-commerce",
+    "tags": ["E-commerce", "WooCommerce", "Payments"],
+    "description": "Loja online completa com gestão de inventário e integração multibanco.",
+    "image": "project-startuplisboa.jpg",
+    "url": "#"
+  },
+  {
+    "id": 3,
+    "title": "HealthCare Patient Portal",
+    "client": "HealthCare Plus",
+    "category": "Web Development",
+    "tags": ["Web", "Healthcare", "Portal"],
+    "description": "Portal de pacientes com marcações online e histórico médico.",
+    "image": "project-healthcare.jpg",
+    "url": "#"
+  },
+  {
+    "id": 4,
+    "title": "Restaurant Brand Identity",
+    "client": "Sabor & Arte",
+    "category": "Branding",
+    "tags": ["Branding", "Design", "UI/UX"],
+    "description": "Identidade visual completa para cadeia de restaurantes em Portugal.",
+    "image": "project-restaurant.jpg",
+    "url": "#"
+  },
+  {
+    "id": 5,
+    "title": "Real Estate Platform",
+    "client": "Imobiliária Premier",
+    "category": "Web Development",
+    "tags": ["Web", "Real Estate", "Maps"],
+    "description": "Plataforma imobilária com pesquisa avançada e integração com mapas.",
+    "image": "project-realestate.jpg",
+ "url": "#"
+  },
+  {
+    "id": 6,
+    "title": "Fitness App Mobile",
+    "client": "FitLife",
+    "category": "Mobile",
+    "tags": ["Mobile", "React Native", "iOS"],
+    "description": "Aplicação mobile para acompanhamento de treinos e nutrição.",
+    "image": "project-fitness.jpg",
+    "url": "#"
+  }
+]

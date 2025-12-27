@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "icon": "code",
+    "title": "Web Development",
+    "shortDescription": "Desenvolvimento de websites modernos e responsivos",
+    "description": "Criamos websites modernos, responsivos e orientados à conversão, utilizando as mais recentes tecnologias web para garantir performance e escalabilidade.",
+    "features": [
+      "HTML5, CSS3, JavaScript moderno",
+      "Sites responsivos (mobile-first)",
+      "Otimização de performance",
+      "SEO técnico integrado"
+    ],
+    "cta": "Saber Mais"
+  },
+  {
+    "id": 2,
+    "icon": "palette",
+    "title": "Web Design",
+    "shortDescription": "Design criativo e intuitivo para experiências únicas",
+    "description": "Desenvolvemos identidades visuais impactantes e designs de interface que capturam a essência da sua marca e proporcionam experiências memoráveis.",
+    "features": [
+      "UI/UX Design moderno",
+      "Identidade visual completa",
+      "Design de interfaces",
+      "Protótipos interativos"
+    ],
+    "cta": "Saber Mais"
+  },
+  {
+    "id": 3,
+    "icon": "shopping-cart",
+    "title": "E-commerce",
+    "shortDescription": "Lojas online completas para vender mais",
+    "description": "Implementamos soluções de comércio eletrónico completas, desde a escolha da plataforma até à integração de pagamentos e gestão de inventário.",
+    "features": [
+      "Lojas WooCommerce e Shopify",
+      "Integração de pagamentos",
+      "Gestão de inventário",
+      "Design conversão-optimizado"
+    ],
+    "cta": "Saber Mais"
+  },
+  {
+    "id": 4,
+    "icon": "trending-up",
+    "title": "Marketing Digital",
+    "shortDescription": "Estratégias que impulsionam resultados",
+    "description": "Desenvolvemos estratégias de marketing digital personalizadas para aumentar a visibilidade da sua marca e gerar leads qualificados.",
+    "features": [
+      "Google Ads e Meta Ads",
+      "Email marketing",
+      "Content marketing",
+      "Análise de métricas"
+    ],
+    "cta": "Saber Mais"
+  },
+  {
+    "id": 5,
+    "icon": "search",
+    "title": "SEO",
+    "shortDescription": "Posicione a sua marca no topo dos resultados",
+    "description": "Otimizamos o seu website para os motores de busca, aumentando a visibilidade orgânica e atraindo tráfego qualificado e relevante.",
+    "features": [
+      "Auditoria SEO completa",
+      "Otimização on-page",
+      "Link building estratégico",
+      "Relatórios mensais"
+    ],
+    "cta": "Saber Mais"
+  },
+  {
+    "id": 6,
+    "icon": "smartphone",
+    "title": "Apps Mobile",
+    "shortDescription": "Aplicações nativas e híbridas",
+    "description": "Desenvolvemos aplicações mobile para iOS e Android, proporcionando experiências fluidas e intuitivas para os seus utilizadores.",
+    "features": [
+      "React Native e Flutter",
+      "UI/UX mobile-first",
+      "Integração com APIs",
+      "Publicação nas app stores"
+    ],
+    "cta": "Saber Mais"
+  }
+]

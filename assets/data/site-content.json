@@ -1,0 +1,90 @@
+{
+  "site": {
+    "name": "VirtualNauta",
+    "tagline": "Soluções Digitais Inovadoras",
+    "description": "Transformamos ideias em experiências digitais eficientes e resultados mensuráveis para o seu negócio.",
+    "logoText": "VirtualNauta",
+    "year": 2025
+  },
+  "hero": {
+    "badge": "Inovação Digital",
+    "title": "Transformamos Ideias em",
+    "highlight": "Experiências Digitais",
+    "subtitle": "Somos uma agência digital especializada em criar soluções web modernas, responsivas e orientadas à conversão.",
+    "ctaPrimary": "Iniciar Projeto",
+    "ctaSecondary": "Ver Portfólio"
+  },
+  "stats": {
+    "projects": 150,
+    "clients": 80,
+    "years": 8,
+    "team": 12
+  },
+  "services": "servicos.json",
+  "projects": "projects.json",
+  "cta": {
+    "title": "Pronto para Impulsionar o Seu Negócio?",
+    "description": "Entre em contacto connosco e descubra como podemos ajudar a transformar a sua presença digital.",
+    "buttonText": "Fale Connosco"
+  },
+  "testimonials": [
+    {
+      "quote": "A VirtualNauta transformou completamente a nossa presença online. O novo site aumentou as nossas conversões em 150%.",
+      "author": "Maria Silva",
+      "role": "Diretora de Marketing",
+      "company": "TechCorp Portugal",
+      "initials": "MS"
+    },
+    {
+      "quote": "Profissionais altamente qualificados e comprometidos. Recomendo vivamente os seus serviços.",
+      "author": "João Ferreira",
+      "role": "CEO",
+      "company": "StartUp Lisboa",
+      "initials": "JF"
+    },
+    {
+      "quote": "Excelente comunicação e resultados exceederam as nossas expectativas. Parabéns pelo trabalho!",
+      "author": "Ana Martins",
+      "role": "Gerente",
+      "company": "Comercio Local",
+      "initials": "AM"
+    }
+  ],
+  "footer": {
+    "about": {
+      "text": "Somos uma agência digital inovadora dedicada a transformar negócios através de soluções tecnológicas modernas e eficazes."
+    },
+    "quickLinks": [
+      { "text": "Início", "url": "/" },
+      { "text": "Sobre Nós", "url": "/pages/sobre.html" },
+      { "text": "Serviços", "url": "/pages/servicos.html" },
+      { "text": "Projetos", "url": "/pages/projetos.html" },
+      { "text": "Blog", "url": "/pages/blog.html" },
+      { "text": "Contacto", "url": "/pages/contacto.html" }
+    ],
+    "services": [
+      { "text": "Web Design", "url": "/pages/servicos.html" },
+      { "text": "Desenvolvimento Web", "url": "/pages/servicos.html" },
+      { "text": "Marketing Digital", "url": "/pages/servicos.html" },
+      { "text": "SEO", "url": "/pages/servicos.html" },
+      { "text": "E-commerce", "url": "/pages/servicos.html" },
+      { "text": "Manutenção", "url": "/pages/servicos.html" }
+    ],
+    "contact": {
+      "address": "Avenida da Liberdade, 123, 1º Andar",
+      "city": "Lisboa, Portugal",
+      "email": "info@virtualnauta.pt",
+      "phone": "+351 21 123 4567"
+    },
+    "social": {
+      "linkedin": "#",
+      "facebook": "#",
+      "instagram": "#"
+    },
+    "legal": {
+      "privacy": "#",
+      "terms": "#",
+      "cookies": "#"
+    }
+  }
+}

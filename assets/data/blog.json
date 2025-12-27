@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "Tendências de Web Design para 2025",
+    "category": "Design",
+    "excerpt": "Descubra as principais tendências que vão dominar o design web em 2025, desde o glassmorphism até interfaces minimalistas.",
+    "content": "O mundo do design web está em constante evolução. Neste artigo, exploramos as tendências mais importantes para 2025...",
+    "author": "Carlos Mendes",
+    "date": "2025-01-15",
+    "readTime": "5 min",
+    "image": "blog-webdesign-2025.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Como Otimizar o SEO do Seu Website",
+    "category": "SEO",
+    "excerpt": "Guia completo sobre como melhorar o posicionamento do seu website nos motores de busca e atrair mais visitantes.",
+    "content": "SEO (Search Engine Optimization) é fundamental para a visibilidade online do seu negócio...",
+    "author": "Inês Rodrigues",
+    "date": "2025-01-10",
+    "readTime": "8 min",
+    "image": "blog-seo-guide.jpg"
+  },
+  {
+    "id": 3,
+    "title": "A Importância do Design Responsivo",
+    "category": "Development",
+    "excerpt": "Entenda por que o design responsivo é essencial nos dias de hoje e como implementá-lo corretamente.",
+    "content": "Com o uso crescente de dispositivos móveis, o design responsivo deixou de ser opcional...",
+    "author": "Pedro Santos",
+    "date": "2025-01-05",
+    "readTime": "6 min",
+    "image": "blog-responsive-design.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Marketing Digital para PME em Portugal",
+    "category": "Marketing",
+    "excerpt": "Estratégias de marketing digital acessíveis para pequenas e médias empresas portuguesas.",
+    "content": "As PME portuguesas têm ao seu alcance ferramentas poderosas de marketing digital...",
+    "author": "Maria Ferreira",
+    "date": "2024-12-28",
+    "readTime": "7 min",
+    "image": "blog-marketing-pme.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Guia de UX para E-commerce",
+    "category": "Design",
+    "excerpt": "Melhores práticas de UX para melhorar a experiência de compra e aumentar conversões na sua loja online.",
+    "content": "A experiência do utilizador é crucial para o sucesso de qualquer e-commerce...",
+    "author": "Carlos Mendes",
+    "date": "2024-12-20",
+    "readTime": "10 min",
+    "image": "blog-ux-ecommerce.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Introdução ao desenvolvimento com React",
+    "category": "Development",
+    "excerpt": "Aprenda os fundamentos do React e como começar a criar aplicações web modernas.",
+    "content": "React é uma das bibliotecas JavaScript mais populares para construção de interfaces...",
+    "author": "Pedro Santos",
+    "date": "2024-12-15",
+    "readTime": "12 min",
+    "image": "blog-react-intro.jpg"
+  }
+]

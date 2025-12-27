@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Leia os nossos artigos sobre web design, desenvolvimento, marketing digital, SEO e tendências tecnológicas. Dicas e insights para o seu negócio.">
+  <title>Blog | VirtualNauta - Artigos sobre Digital</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="../data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%233b82f6'/%3E%3Ctext x='20' y='28' font-family='Arial' font-size='20' font-weight='bold' fill='white' text-anchor='middle'%3EVN%3C/text%3E%3C/svg%3E">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="../assets/css/reset.css">
+  <link rel="stylesheet" href="../assets/css/variables.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">VN</div>
+        <span class="logo-text">VirtualNauta</span>
+      </a>
+      
+      <nav class="nav">
+        <ul class="nav-menu">
+          <li><a href="../index.html" class="nav-link">Início</a></li>
+          <li><a href="sobre.html" class="nav-link">Sobre</a></li>
+          <li><a href="servicos.html" class="nav-link">Serviços</a></li>
+          <li><a href="projetos.html" class="nav-link">Projetos</a></li>
+          <li><a href="blog.html" class="nav-link active">Blog</a></li>
+          <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+        </ul>
+        
+        <a href="contacto.html" class="header-cta">Pedir Orçamento</a>
+      </nav>
+      
+      <div class="mobile-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+  
+  <!-- Mobile Overlay -->
+  <div class="nav-overlay"></div>
+
+  <main>
+    <!-- Page Header -->
+    <section class="page-header" id="page-header">
+      <div class="page-header-inner container">
+        <h1 class="page-title">Blog</h1>
+        <p class="page-description">
+          Artigos, tutoriais e insights sobre web design, desenvolvimento, 
+          marketing digital e tendências tecnológicas.
+        </p>
+        <div class="breadcrumb">
+          <a href="../index.html">Início</a>
+          <span class="breadcrumb-separator">/</span>
+          <span>Blog</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="section" id="blog">
+      <div class="container">
+        <div class="tabs" style="margin-bottom: var(--space-10);">
+          <div class="tabs-list">
+            <button class="tab-btn active" data-filter="all">Todos</button>
+            <button class="tab-btn" data-filter="Design">Design</button>
+            <button class="tab-btn" data-filter="Development">Development</button>
+            <button class="tab-btn" data-filter="Marketing">Marketing</button>
+            <button class="tab-btn" data-filter="SEO">SEO</button>
+          </div>
+        </div>
+        
+        <div class="grid grid-3 blog-grid" id="blog-grid">
+          <!-- Blog posts loaded via JavaScript -->
+        </div>
+        
+        <div class="pagination">
+          <button class="pagination-btn" disabled>
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+          <button class="pagination-btn active">1</button>
+          <button class="pagination-btn">2</button>
+          <button class="pagination-btn">3</button>
+          <span class="pagination-ellipsis">...</span>
+          <button class="pagination-btn">5</button>
+          <button class="pagination-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="section" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div style="max-width: 600px; margin: 0 auto; text-align: center;">
+          <span class="section-subtitle">Newsletter</span>
+          <h2 class="section-title">Fique Por Dentro das Novidades</h2>
+          <p class="section-description" style="margin-bottom: var(--space-8);">
+            Subscreva a nossa newsletter e receba as últimas tendências, 
+            dicas e insights sobre marketing digital diretamente no seu email.
+          </p>
+          <form style="display: flex; gap: var(--space-4); max-width: 500px; margin: 0 auto; flex-wrap: wrap; justify-content: center;">
+            <input 
+              type="email" 
+              class="form-input" 
+              placeholder="O seu email" 
+              style="flex: 1; min-width: 250px;"
+              required
+            >
+            <button type="submit" class="btn btn-primary">Subscrever</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="logo-icon">VN</div>
+            <span>VirtualNauta</span>
+          </div>
+          <p>Somos uma agência digital inovadora dedicada a transformar negócios através de soluções tecnológicas modernas e eficazes.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-heading">Links Rápidos</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre Nós</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="projetos.html">Projetos</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-heading">Serviços</h4>
+          <ul class="footer-links">
+            <li><a href="servicos.html">Web Design</a></li>
+            <li><a href="servicos.html">Desenvolvimento Web</a></li>
+            <li><a href="servicos.html">Marketing Digital</a></li>
+            <li><a href="servicos.html">SEO</a></li>
+            <li><a href="servicos.html">E-commerce</a></li>
+            <li><a href="servicos.html">Apps Mobile</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-heading">Contacto</h4>
+          <div class="footer-contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <p>Avenida da Liberdade, 123<br>Lisboa, Portugal</p>
+          </div>
+          <div class="footer-contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            <p>info@virtualnauta.pt</p>
+          </div>
+          <div class="footer-contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <p>+351 21 123 4567</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2025 VirtualNauta. Todos os direitos reservados.</p>
+        <div class="footer-legal">
+          <a href="#">Privacidade</a>
+          <a href="#">Termos</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="../assets/js/data-loader.js"></script>
+  <script src="../assets/js/menu.js"></script>
+  <script src="../assets/js/carousel.js"></script>
+  <script src="../assets/js/main.js"></script>
+  
+  <script>
+    // Blog filter functionality
+    document.addEventListener('DOMContentLoaded', () => {
+      const tabBtns = document.querySelectorAll('.tab-btn');
+      
+      tabBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          tabBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          
+          const filter = btn.dataset.filter;
+          filterPosts(filter);
+        });
+      });
+    });
+    
+    function filterPosts(filter) {
+      const postCards = document.querySelectorAll('.blog-card');
+      
+      postCards.forEach(card => {
+        if (filter === 'all') {
+          card.style.display = 'block';
+        } else {
+          const category = card.querySelector('.blog-category');
+          if (category && category.textContent === filter) {
+            card.style.display = 'block';
+          } else {
+            card.style.display = 'none';
+          }
+        }
+      });
+    }
+  </script>
+</body>
+</html>
